@@ -89,7 +89,7 @@ namespace NoCheatsInMySpeedruns.Bootstrap
 
         void Update()
         {
-            if (RuleLog.IsOn()) ModLog.Every("Plugin.Update", 2d, $"Plugin.Update()");
+            if (RuleLog.IsOn()) ModLog.Every("Plugin.Update", 2d, $"Plugin.Update: tick - installer={(_installer != null ? "installed" : "<none>")}, configWatcher={(_cfgWatcher != null ? "watching" : "<none>")}");
             if (_cfgWatcher != null) _cfgWatcher.Tick();
         }
 

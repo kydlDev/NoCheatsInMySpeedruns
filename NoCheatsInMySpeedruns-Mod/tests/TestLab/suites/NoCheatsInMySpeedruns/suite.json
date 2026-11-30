@@ -3,7 +3,7 @@
   "description": "NoCheatsInMySpeedruns: loads with its exact KydlCore, registers its KY hub page, every feature switches live, its commands reach the real handlers (MIGRATION_PLAN C14-C21)",
   "requireMods": [
     { "guid": "com.kydldev.NoCheatsInMySpeedruns", "minVersion": "1.0.0" },
-    { "guid": "com.kydldev.KydlCore", "minVersion": "1.1.3" }
+    { "guid": "com.kydldev.KydlCore", "minVersion": "1.2.0" }
   ],
   "configOverrides": [
     { "guid": "com.kydldev.NoCheatsInMySpeedruns", "section": "General", "key": "Enable Mod", "value": "true" },
