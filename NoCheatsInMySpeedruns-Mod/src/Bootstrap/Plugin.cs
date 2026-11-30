@@ -11,7 +11,7 @@ using NoCheatsInMySpeedruns.Core;
 namespace NoCheatsInMySpeedruns.Bootstrap
 {
     /// <summary>
-    /// NoCheatsInMySpeedruns: TBD - ask the user and update this line.
+    /// NoCheatsInMySpeedruns: Keeps speedruns honest: hides the BepInEx console and log details, and permanently marks a world/character as an invalid run when dev commands (devcommands, debugmode) are used.
     /// Entry point. Order in Awake matters: log first, then the config (player settings), then text, then everything that uses them.
     /// </summary>
     [BepInPlugin(ModGuid, ModName, ModVersion)]

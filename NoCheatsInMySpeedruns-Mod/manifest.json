@@ -2,7 +2,7 @@
   "name": "NoCheatsInMySpeedruns",
   "version_number": "1.0.0",
   "website_url": "",
-  "description": "TBD - ask the user and update this line.",
+  "description": "Keeps speedruns honest: hides the BepInEx console and log details, and permanently marks a world/character as an invalid run when dev commands (devcommands, debugmode) are used.",
   "dependencies": [
     "denikson-BepInExPack_Valheim-5.4.2202",
     "KydlDev-KydlCore-1.2.0"

@@ -1,6 +1,6 @@
 # NoCheatsInMySpeedruns
 
-TBD - ask the user and update this line.
+Keeps speedruns honest: hides the BepInEx console and log details, and permanently marks a world/character as an invalid run when dev commands (devcommands, debugmode) are used.
 
 ## Features
 - (fill in)
